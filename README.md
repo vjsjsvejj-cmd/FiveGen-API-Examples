@@ -92,31 +92,6 @@ FiveGen AI 是一款专业的 AI 图像与视频生成平台，聚合多家主�
 ---
 ```
 
-### 关键技术点
-
-- **异步任务轮询**：`BaseApiClient._poll_task()` 统一轮询机制，支持进度回调和超时控制
-- **HMAC Token 认证**：使用 `hmac + hashlib.sha256` 实现类 JWT token，无需额外依赖
-- **Socket.IO 实时通信**：生成进度、房间状态、在线人数等实时推送
-- **多模型路由**：根据模型名称自动路由到对应 API 客户端（GRSAI/Volcengine/DashScope）
-- **前端热更新代理**：开发环境 Vite HMR + API 代理，生产环境静态文件服务 + 反向代理
-
----
-
-
----
-
-## API 兼容性
-
-FiveGen AI 的 API 接口与 OpenAI 官方接口完全兼容，支持以下端点：
-
-- `POST /api/generate/image` - 图像生成
-- `POST /api/generate/video` - 视频生成
-- `GET /api/room/online/{room_id}` - 房间在线用户
-- `POST /api/auth/login` - 用户登录
-- `POST /api/credit/recharge` - 积分充值
-
----
-
 ## 许可证
 
 Copyright 2026 FiveService. All rights reserved.
